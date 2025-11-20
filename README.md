@@ -12,7 +12,7 @@ cd turtlebot4_ws/src
 ```
 ### Clone this repo 
 ```
-git clone https://github.com/MasdikaAliman/turtlebot4_nav_point_to_point.git
+git clone https://github.com/Trisaputraezha/Slam_Navigation_Point-to-Point_Turtlebot4
 ```
 ### Install package and dependiencies
 ```
@@ -72,4 +72,8 @@ ros2 launch turtlebot4_viz view_robot.launch.py # This Humble
 source install/setup.bash
 ros2 run turtlebot4_pick_place turtlebot4_pick_place_node
 ```
-
+### Video Mapping Turtlebot4
+https://youtu.be/RjPjTwz37cg
+### Video Demonstrate Point to Point
+https://youtu.be/XMuy7byeXuQ
+### Explanation
