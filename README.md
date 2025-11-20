@@ -73,7 +73,9 @@ source install/setup.bash
 ros2 run turtlebot4_pick_place turtlebot4_pick_place_node
 ```
 ### Video Mapping Turtlebot4
-https://youtu.be/RjPjTwz37cg
+[![Video](https://img.youtube.com/vi/RjPjTwz37cg/hqdefault.jpg)](https://www.youtube.com/watch?v=RjPjTwz37cg)
+
 ### Video Demonstrate Point to Point
-https://youtu.be/XMuy7byeXuQ
-### Explanation
+[![Video](https://img.youtube.com/vi/XMuy7byeXuQ/hqdefault.jpg)](https://www.youtube.com/watch?v=XMuy7byeXuQ)
+
+### Code Explanation
